@@ -71,7 +71,7 @@ export const projects = [
     description: 'Şık ve zarif bir baby shower organizasyonu. Pastel tonlar, çiçek düzenlemeleri ve özel ikramlar.',
     fullDescription: 'Selin&apos;in baby shower partisi, pastel tonların ve zarif çiçek düzenlemelerinin hakim olduğu şık bir kutlama oldu. The Marmara&apos;nın özel salonunda gerçekleştirilen etkinlikte, 50 davetli anne adayının mutluluğunu paylaştı.',
     highlights: ['50 Davetli', 'Çiçek Düzenlemeleri', 'Özel İkramlar', 'Bebek Oyunları'],
-    gallery: ['/img/baby-shower/baby-shower1.webp', '/img/baby-shower/baby-shower2.webp', '/img/baby-shower/baby-shower3.jpg','/img/baby-shower/baby-shower3.jpeg'],
+    gallery: ['/img/baby-shower/baby-shower1.webp', '/img/baby-shower/baby-shower2.webp', '/img/baby-shower/baby-shower3.jpg','/img/baby-shower/baby-shower4.jpeg'],
     image: '/img/baby-shower/baby-shower1.webp',
 
   },
