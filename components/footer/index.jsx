@@ -181,7 +181,7 @@ export default function Footer() {
         <div className="container mx-auto px-4 md:px-8 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-primary-foreground/50 text-sm">
-              &copy; 2024 İncitozu. Tüm hakları saklıdır.
+              &copy; 2026 İncitozu. Tüm hakları saklıdır.
             </p>
             <div className="flex items-center gap-6">
               <Link href="/gizlilik" className="text-primary-foreground/50 text-sm hover:text-primary transition-colors">
